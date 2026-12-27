@@ -314,4 +314,16 @@ dotnet KunbaServer.dll --urls=http://localhost:2024/
 
 M-Eco: Server and Sub-Domain setup with basic html page done. 
 
+-....................................
+To update the A- Name:
+1. Go on Goddady
+2. Click My Domains
+3. Click on Domain you want to update the A-Name.
+4. Click on DNS option
+5. If A-Name list appear then Delete @ and www lines from list and re-enter/ add A record with @ and www record and save IP address in it. And save.
+6. If A- Name list does not appear. Click to update the DNS Namespace server name to Goddady's own namespace servers. Click on Goddady recomended option. And then save. 
+7. Go back to My Domains again.
+8. Click on the same Domain name and now you will be able to see the A-Name list under DNS option of that domain.
+9. Do required steps to update A-Name.
+
 
